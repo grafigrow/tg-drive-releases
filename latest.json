@@ -1,7 +1,7 @@
 {
-    "versionCode":  10,
-    "versionName":  "1.5.4",
-    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.4/TGDrive-v1.5.4.apk",
-    "notes":  "Instant zero-lag in-app update detection (GitHub Releases API + auto-check on app resume \u0026 Settings open) plus all-format video streaming fixes \u0026 Download \u0026 Play Locally mode.",
-    "publishedAt":  "2026-12-23T17:52:22Z"
+    "versionCode":  11,
+    "versionName":  "1.5.5",
+    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.5/TGDrive-v1.5.5.apk",
+    "notes":  "Fixes GramJS InputFileLocation cast error during video streaming by building Api.InputDocumentFileLocation directly from msg.media. All video formats now stream smoothly in-app.",
+    "publishedAt":  "2026-12-23T18:00:33Z"
 }
