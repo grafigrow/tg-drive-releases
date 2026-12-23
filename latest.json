@@ -1,7 +1,7 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.5.0",
-    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.0/TGDrive-v1.5.0.apk",
-    "notes":  "All-format Hardware/Software HD Video Player (HEVC/H.265, 4K HDR, MP4, MOV, MKV, 3GP, AVI, WebM, TS, FLV), Backup Security Questions for forgotten App \u0026 Folder PINs, and a refreshed premium dark-glass design.",
-    "publishedAt":  "2026-12-23T15:33:30Z"
+    "versionCode":  7,
+    "versionName":  "1.5.1",
+    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.1/TGDrive-v1.5.1.apk",
+    "notes":  "Fixes ERROR_CODE_PARSING_CONTAINER_UNSUPPORTED on video playback by hosting ExoPlayer inside MainActivity (keeping Telegram streaming alive at full speed), direct MTProto GetFile chunk fetching, and hardened HTTP 206 streaming.",
+    "publishedAt":  "2026-12-23T15:44:09Z"
 }
