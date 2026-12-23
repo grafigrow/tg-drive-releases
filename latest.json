@@ -1,7 +1,7 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.5.2",
-    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.2/TGDrive-v1.5.2.apk",
-    "notes":  "CRITICAL FIX: Fixes Capacitor PluginCall.getLong bug that caused 0-byte video streams and repeated upload offsets for files under 2 GB. All video formats (H.264, HEVC/H.265 8-bit \u0026 10-bit HDR, MOV, MKV, WebM, 3GP, AVI, TS) now upload bit-perfect and play smoothly in-app.",
-    "publishedAt":  "2026-12-23T15:56:39Z"
+    "versionCode":  9,
+    "versionName":  "1.5.3",
+    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.3/TGDrive-v1.5.3.apk",
+    "notes":  "Fixes ERROR_CODE_IO_BAD_HTTP_STATUS on video streaming by dispatching Capacitor stream events on Android UI thread, fetching chunks directly over the primary Telegram WebSocket with instant block-0 pre-warm, and adding a Download \u0026 Play Locally option.",
+    "publishedAt":  "2026-12-23T17:41:38Z"
 }
