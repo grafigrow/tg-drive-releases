@@ -1,7 +1,7 @@
 {
-    "versionCode":  9,
-    "versionName":  "1.5.3",
-    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.3/TGDrive-v1.5.3.apk",
-    "notes":  "Fixes ERROR_CODE_IO_BAD_HTTP_STATUS on video streaming by dispatching Capacitor stream events on Android UI thread, fetching chunks directly over the primary Telegram WebSocket with instant block-0 pre-warm, and adding a Download \u0026 Play Locally option.",
-    "publishedAt":  "2026-12-23T17:41:38Z"
+    "versionCode":  10,
+    "versionName":  "1.5.4",
+    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.4/TGDrive-v1.5.4.apk",
+    "notes":  "Instant zero-lag in-app update detection (GitHub Releases API + auto-check on app resume \u0026 Settings open) plus all-format video streaming fixes \u0026 Download \u0026 Play Locally mode.",
+    "publishedAt":  "2026-12-23T17:52:22Z"
 }
