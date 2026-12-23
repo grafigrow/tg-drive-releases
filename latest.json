@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.5.1",
-    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.1/TGDrive-v1.5.1.apk",
-    "notes":  "Fixes ERROR_CODE_PARSING_CONTAINER_UNSUPPORTED on video playback by hosting ExoPlayer inside MainActivity (keeping Telegram streaming alive at full speed), direct MTProto GetFile chunk fetching, and hardened HTTP 206 streaming.",
-    "publishedAt":  "2026-12-23T15:44:09Z"
+    "versionCode":  8,
+    "versionName":  "1.5.2",
+    "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/download/v1.5.2/TGDrive-v1.5.2.apk",
+    "notes":  "CRITICAL FIX: Fixes Capacitor PluginCall.getLong bug that caused 0-byte video streams and repeated upload offsets for files under 2 GB. All video formats (H.264, HEVC/H.265 8-bit \u0026 10-bit HDR, MOV, MKV, WebM, 3GP, AVI, TS) now upload bit-perfect and play smoothly in-app.",
+    "publishedAt":  "2026-12-23T15:56:39Z"
 }
