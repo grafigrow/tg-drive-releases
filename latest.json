@@ -1,7 +1,7 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.6.2",
+    "versionCode":  15,
+    "versionName":  "1.6.3",
     "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/latest/download/TGDrive.apk",
-    "notes":  "Whole-Phone Auto-Backup \u0026 Automatic Smart Collections: detects Android 14+ partial photo access with 1-tap Full Access shortcut, optional Whole-Phone Access to auto-backup Documents, PDFs, Downloads, WhatsApp \u0026 Audio neatly by folder (up to 25,000 files + keep-screen-awake), and instant offline bundled ML Kit Face \u0026 Smile detection that organizes Smart Collections automatically without hanging.",
-    "publishedAt":  "2026-12-28T20:18:24Z"
+    "notes":  "Background backup service with live notification (keeps uploading even when switching apps or locking screen), anti-rate-limit backup pacing, cancel active uploads, 1-tap Free Up Phone Space, continuous automatic Smart Collections, Wi-Fi-only old-video frame previews, low-RAM disk-cached photo viewer, guided in-app update install permission, channel safety tips, and 30-day multi-phone delete sync.",
+    "publishedAt":  "2026-12-28T20:35:41Z"
 }
