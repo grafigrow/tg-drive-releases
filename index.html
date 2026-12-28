@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TGDrive — Unlimited Private Telegram Cloud Drive &amp; Photos</title>
+    <meta
+      name="description"
+      content="Download the latest version of TGDrive for Android. Unlimited cloud drive, Google Photos–style gallery, and HD video player powered directly by your own Telegram account."
+    />
+    <style>
+      :root {
+        --bg: #050814;
+        --card: rgba(15, 23, 42, 0.82);
+        --border: rgba(255, 255, 255, 0.09);
+        --sky: #38bdf8;
+        --indigo: #818cf8;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background:
+          radial-gradient(ellipse at top, rgba(56, 189, 248, 0.18), transparent 55%),
+          radial-gradient(ellipse at bottom right, rgba(99, 102, 241, 0.16), transparent 55%),
+          var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 16px;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        width: 100%;
+        max-width: 460px;
+        text-align: center;
+      }
+      .logo {
+        width: 72px;
+        height: 72px;
+        margin: 0 auto 18px;
+        border-radius: 22px;
+        background: linear-gradient(135deg, var(--sky), var(--indigo));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 18px 40px rgba(56, 189, 248, 0.28);
+      }
+      h1 {
+        font-size: 30px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      .tagline {
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.55;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 14px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: rgba(56, 189, 248, 0.12);
+        border: 1px solid rgba(56, 189, 248, 0.3);
+        color: #7dd3fc;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .card {
+        margin-top: 24px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 26px;
+        padding: 24px;
+        backdrop-filter: blur(18px);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+      .cta {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 15px 20px;
+        border-radius: 16px;
+        background: linear-gradient(90deg, var(--sky), var(--indigo));
+        color: #020617;
+        font-weight: 800;
+        font-size: 15px;
+        text-decoration: none;
+        box-shadow: 0 12px 30px rgba(56, 189, 248, 0.25);
+        transition: transform 0.15s ease;
+      }
+      .cta:active {
+        transform: scale(0.98);
+      }
+      .meta {
+        margin-top: 12px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .notes {
+        margin-top: 16px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        background: rgba(2, 6, 23, 0.65);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        text-align: left;
+        font-size: 12px;
+        color: #cbd5e1;
+        line-height: 1.5;
+      }
+      .notes strong {
+        color: #fff;
+        display: block;
+        margin-bottom: 4px;
+      }
+      .grid {
+        margin-top: 18px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        text-align: left;
+      }
+      .feat {
+        background: rgba(2, 6, 23, 0.55);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 16px;
+        padding: 12px;
+      }
+      .feat b {
+        font-size: 12.5px;
+        color: #f1f5f9;
+        display: block;
+      }
+      .feat span {
+        font-size: 11px;
+        color: var(--muted);
+        line-height: 1.4;
+      }
+      .foot {
+        margin-top: 18px;
+        font-size: 11px;
+        color: #64748b;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="logo" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#020617" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+        </svg>
+      </div>
+      <h1>TGDrive</h1>
+      <p class="tagline">
+        Unlimited private cloud drive, Google Photos–style gallery &amp; HD video player powered directly by your own Telegram account.
+      </p>
+      <div class="badge" id="verBadge">Always Latest Android APK · 100% Free &amp; Private</div>
+
+      <section class="card">
+        <a
+          class="cta"
+          id="dlBtn"
+          href="https://github.com/grafigrow/tg-drive-releases/releases/latest/download/TGDrive.apk"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download Latest TGDrive
+        </a>
+        <div class="meta" id="metaLine">Android 7.0+ · Signed APK · Keeps all data on updates</div>
+        <div class="notes" id="notesBox" style="display: none">
+          <strong id="notesTitle">What's New</strong>
+          <span id="notesText"></span>
+        </div>
+
+        <div class="grid">
+          <div class="feat">
+            <b>Unlimited Cloud</b>
+            <span>Zero third-party servers — files stay inside your private Telegram channel.</span>
+          </div>
+          <div class="feat">
+            <b>Gallery &amp; Memories</b>
+            <span>Auto-backup, swipe viewer, pinch-zoom, portraits &amp; special day wishes.</span>
+          </div>
+          <div class="feat">
+            <b>All-Format HD Player</b>
+            <span>Streams MP4, HEVC, MKV, MOV, 3GP, AVI &amp; WebM with subtitles &amp; speed control.</span>
+          </div>
+          <div class="feat">
+            <b>PIN &amp; Vault Locks</b>
+            <span>App PIN, auto-lock timer, locked folders &amp; backup security questions.</span>
+          </div>
+        </div>
+      </section>
+
+      <p class="foot">
+        Bookmark or share this single page — it always serves the newest version of TGDrive.<br />
+        Independent client using the Telegram API; not affiliated with Telegram FZ-LLC.
+      </p>
+    </main>
+
+    <script>
+      const isBeta = new URLSearchParams(window.location.search).get('beta') === '1';
+      const apiUrl = isBeta
+        ? 'https://api.github.com/repos/grafigrow/tg-drive-releases/releases'
+        : 'https://api.github.com/repos/grafigrow/tg-drive-releases/releases/latest';
+      fetch(apiUrl)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          const rel = Array.isArray(data)
+            ? data.find((x) => x.prerelease) || data[0]
+            : data;
+          if (!rel || !rel.tag_name) return;
+          const ver = rel.tag_name.replace(/^v/i, '');
+          document.getElementById('verBadge').textContent =
+            (rel.prerelease ? 'Preview Build: v' : 'Latest Release: v') + ver + ' · 100% Private';
+          const asset =
+            (rel.assets || []).find((a) => a.name === 'TGDrive.apk') ||
+            (rel.assets || []).find((a) => (a.name || '').endsWith('.apk'));
+          if (asset && asset.browser_download_url) {
+            document.getElementById('dlBtn').href = asset.browser_download_url;
+            const mb = (asset.size / (1024 * 1024)).toFixed(1);
+            document.getElementById('metaLine').textContent =
+              'Version ' + ver + ' · ' + mb + ' MB · Android 7.0+ · Safe in-place update';
+          }
+          if (rel.body) {
+            document.getElementById('notesTitle').textContent = "What's New in v" + ver;
+            document.getElementById('notesText').textContent = rel.body;
+            document.getElementById('notesBox').style.display = 'block';
+          }
+        })
+        .catch(() => {});
+    </script>
+  </body>
+</html>
