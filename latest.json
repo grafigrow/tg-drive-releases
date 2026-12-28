@@ -1,7 +1,7 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.6.1",
+    "versionCode":  14,
+    "versionName":  "1.6.2",
     "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/latest/download/TGDrive.apk",
-    "notes":  "Bulletproof reinstall \u0026 storage recovery: finds existing TGDrive channels across 300+ active \u0026 archived chats, auto-picks richest channel if duplicates exist, 3-tier pinned/recent/orphan file rescue so zero files are ever lost after uninstall/reinstall, background sync flush, 1-tap Recover Files in Settings, Grid multi-select badges, and crisp photo Memories.",
-    "publishedAt":  "2026-12-28T19:54:56Z"
+    "notes":  "Whole-Phone Auto-Backup \u0026 Automatic Smart Collections: detects Android 14+ partial photo access with 1-tap Full Access shortcut, optional Whole-Phone Access to auto-backup Documents, PDFs, Downloads, WhatsApp \u0026 Audio neatly by folder (up to 25,000 files + keep-screen-awake), and instant offline bundled ML Kit Face \u0026 Smile detection that organizes Smart Collections automatically without hanging.",
+    "publishedAt":  "2026-12-28T20:18:24Z"
 }
