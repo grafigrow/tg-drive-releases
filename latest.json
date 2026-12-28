@@ -1,7 +1,7 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.6.0",
+    "versionCode":  13,
+    "versionName":  "1.6.1",
     "apkUrl":  "https://github.com/grafigrow/tg-drive-releases/releases/latest/download/TGDrive.apk",
-    "notes":  "Google Drive-style photo \u0026 video thumbnails in Files Grid \u0026 List, strict locked folder privacy, PIN auto-lock + 5-try lockout, cascade folder Trash with 1-tap Undo, pinch-to-zoom photo viewer, accurate ML Kit Portraits \u0026 Best Smiles, Photos multi-select \u0026 visual search, Files sort picker, cleaner single-Back Video Player, collapsible Settings, and direct Contact Creator support (@grafigrow \u0026 Email).",
-    "publishedAt":  "2026-12-28T19:38:50Z"
+    "notes":  "Bulletproof reinstall \u0026 storage recovery: finds existing TGDrive channels across 300+ active \u0026 archived chats, auto-picks richest channel if duplicates exist, 3-tier pinned/recent/orphan file rescue so zero files are ever lost after uninstall/reinstall, background sync flush, 1-tap Recover Files in Settings, Grid multi-select badges, and crisp photo Memories.",
+    "publishedAt":  "2026-12-28T19:54:56Z"
 }
